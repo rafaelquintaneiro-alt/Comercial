@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://rafaelquintaneiro-alt.github.io/Comercial/bar-do-amaral/sitemap.xml
